@@ -1,5 +1,4 @@
 # Hospital Consolidation & Nursing Wages in the U.S. (2014–2022)
-### A People Analytics Portfolio Project
 
 > **Inspiration:** This project began as a hypothesis from listening to *The Daily* (New York Times), episode ["The Young Economic Populists Reshaping the Left"](https://www.nytimes.com/2026/06/11/podcasts/the-daily/college-graduates-left-economic-populism.html) (June 11, 2026), featuring journalist **Noam Scheiber**. The episode describes how healthcare consolidation — accelerated by the ACA — reduced employer competition for workers, suppressing wages and autonomy. I wanted to test that claim with public data.
 
